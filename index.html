@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Nir Chodorov</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Barlow:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--red:light-dark(#db0007,#a30006);--ink:#fff;--card:light-dark(#fff,#1a1a1f);--cink:light-dark(#0b1d3f,#fff);--gold:#c8a15a}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;min-height:100vh;color:var(--ink);font:17px/1.5 Barlow,system-ui,sans-serif;overflow-x:clip;display:grid;place-items:center;padding:28px 16px;background:repeating-linear-gradient(90deg,transparent 0 60px,rgba(0,0,0,.07) 60px 120px),var(--red)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+main{width:100%;max-width:460px;display:grid;gap:26px;text-align:center}
+.hero{margin:0 auto;width:min(70vw,260px);aspect-ratio:1}
+.hero svg{width:100%;height:100%}
+.kick{font:500 15px Oswald,sans-serif;letter-spacing:.04em;color:var(--gold);margin:0 0 6px}
+h1{font:700 clamp(40px,12vw,56px)/1.02 Oswald,sans-serif;margin:0;text-transform:uppercase}
+.tag{font-size:20px;margin:10px 0 0}
+.stripe{height:6px;width:120px;margin:14px auto 0;background:linear-gradient(90deg,#fff 0 40%,var(--gold) 40% 60%,#fff 60%);border-radius:3px}
+.links{display:grid;gap:14px}
+.links a{display:flex;align-items:center;gap:16px;min-height:70px;padding:12px 20px;border-radius:14px;background:var(--card);color:var(--cink);text-decoration:none;text-align:start;font:700 19px Oswald,sans-serif;border-left:8px solid var(--gold);box-shadow:0 6px 0 rgba(0,0,0,.25);transition:transform .15s}
+.links a:hover{transform:translateY(-2px)}
+.links a:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.links svg{width:36px;height:36px;flex:none}
+.links small{display:block;font:500 15px Barlow,sans-serif;opacity:.7}
+.copy{justify-self:center;background:#fff;border:0;color:#db0007;font:700 15px Oswald,sans-serif;border-radius:999px;padding:10px 22px;min-height:44px;cursor:pointer;box-shadow:0 4px 0 rgba(0,0,0,.25)}
+.copy:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+</style>
+</head>
+<body>
+<main>
+<div class="hero">
+<svg viewBox="0 0 200 200" aria-hidden="true">
+<circle cx="100" cy="100" r="96" fill="none" stroke="#fff" stroke-width="3" opacity=".55"/>
+<line x1="0" y1="100" x2="200" y2="100" stroke="#fff" stroke-width="3" opacity=".55"/>
+<circle cx="100" cy="100" r="70" fill="#fff"/>
+<circle cx="100" cy="100" r="70" fill="none" stroke="#c8a15a" stroke-width="5"/>
+<g fill="#0b1d3f" opacity=".14">
+<polygon points="100,40 116,52 110,70 90,70 84,52"/>
+<polygon points="40,96 54,84 66,98 60,116 44,114"/>
+<polygon points="160,96 146,84 134,98 140,116 156,114"/>
+<polygon points="72,150 80,134 100,138 104,156 86,164"/>
+<polygon points="128,150 120,134 100,138 96,156 114,164"/>
+</g>
+<text x="100" y="124" text-anchor="middle" font-family="Oswald,sans-serif" font-weight="700" font-size="66" fill="#db0007">NC</text>
+</svg>
+</div>
+<div>
+<p class="kick">Matchday contact</p>
+<h1>Nir Chodorov</h1>
+<p class="tag">Stay in touch 🙌🏼</p>
+<div class="stripe"></div>
+</div>
+<nav class="links">
+<a href="https://www.instagram.com/nir_chodorov/" target="_blank" rel="noopener">
+<svg viewBox="0 0 36 36"><defs><linearGradient id="ig" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#feda75"/><stop offset=".45" stop-color="#d62976"/><stop offset="1" stop-color="#4f5bd5"/></linearGradient></defs><rect width="36" height="36" rx="10" fill="url(#ig)"/><rect x="8" y="8" width="20" height="20" rx="6" fill="none" stroke="#fff" stroke-width="2.4"/><circle cx="18" cy="18" r="4.8" fill="none" stroke="#fff" stroke-width="2.4"/><circle cx="24" cy="12" r="1.5" fill="#fff"/></svg>
+<span>Instagram<small>@nir_chodorov</small></span>
+</a>
+<a href="https://www.linkedin.com/in/nir-chodorov-nirchod" target="_blank" rel="noopener">
+<svg viewBox="0 0 36 36"><rect width="36" height="36" rx="8" fill="#0a66c2"/><rect x="8" y="14" width="4.4" height="14" fill="#fff"/><circle cx="10.2" cy="9.6" r="2.6" fill="#fff"/><path d="M16 14h4.2v2c.7-1.3 2.3-2.4 4.6-2.4 4 0 4.8 2.6 4.8 6V28h-4.4v-7.2c0-1.8-.1-3.4-2.1-3.4s-2.6 1.6-2.6 3.3V28H16z" fill="#fff"/></svg>
+<span>LinkedIn<small>Nir Chodorov</small></span>
+</a>
+<a href="tel:+447923274997">
+<svg viewBox="0 0 36 36"><rect width="36" height="36" rx="18" fill="#db0007"/><path d="M13.2 9.5l2.6 4.6c.3.6.2 1.3-.3 1.8l-1.6 1.5c1 2.2 2.8 4 5 5l1.5-1.6c.5-.5 1.2-.6 1.8-.3l4.6 2.6c.6.4.9 1.1.6 1.8-.8 2-2.7 3.4-4.9 3.1C15.7 27.2 8.8 20.3 8 13.5c-.3-2.2 1.1-4.1 3.1-4.9.7-.3 1.4 0 1.8.6z" fill="#fff"/></svg>
+<span>Call me<small>+44 7923 274997</small></span>
+</a>
+</nav>
+<button class="copy" id="copy" type="button">Copy phone number</button>
+</main>
+<script>
+var b=document.getElementById('copy');
+b.addEventListener('click',function(){
+if(navigator.clipboard){navigator.clipboard.writeText('+447923274997').then(function(){b.textContent='Copied ✓'},function(){b.textContent='+44 7923 274997'})}else{b.textContent='+44 7923 274997'}
+setTimeout(function(){b.textContent='Copy phone number'},2200);
+});
+</script>
+</body>
+</html>
